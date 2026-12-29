@@ -1,0 +1,22 @@
+{
+  "exceptions": [
+    {"id": "EXC-001", "control": "ECC 2-10", "risk": "medium", "owner": "platform",
+     "approved_by": "security-lead", "approved_on": "2026-06-01", "expires_on": "2027-06-01",
+     "compensating_control": "weekly manual review of the affected hosts", "status": "open"},
+    {"id": "EXC-002", "control": "ECC 2-2", "risk": "high", "owner": "identity",
+     "approved_by": "ciso", "approved_on": "2026-02-10", "expires_on": "2026-11-30",
+     "compensating_control": "session recording on the shared admin account", "status": "open"},
+    {"id": "EXC-003", "control": "ECC 2-9", "risk": "critical", "owner": "",
+     "approved_by": "ciso", "approved_on": "2026-09-01", "expires_on": "",
+     "compensating_control": "", "status": "open"},
+    {"id": "EXC-004", "control": "ECC 2-12", "risk": "low", "owner": "soc",
+     "approved_by": "security-lead", "approved_on": "2026-12-01", "expires_on": "2027-01-20",
+     "compensating_control": "daily log review", "status": "open"},
+    {"id": "EXC-005", "control": "ECC 4-1", "risk": "medium", "owner": "procurement",
+     "approved_by": "", "approved_on": "2026-05-15", "expires_on": "2026-12-15",
+     "compensating_control": "contract clause added", "status": "open"},
+    {"id": "EXC-006", "control": "ECC 2-13", "risk": "high", "owner": "soc",
+     "approved_by": "ciso", "approved_on": "2026-03-01", "expires_on": "2026-09-01",
+     "compensating_control": "manual escalation path", "status": "closed"}
+  ]
+}
